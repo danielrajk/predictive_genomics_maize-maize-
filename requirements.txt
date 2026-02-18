@@ -1,0 +1,10 @@
+﻿numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+tensorflow==2.15.0
+shap
+tqdm
+matplotlib
+seaborn 

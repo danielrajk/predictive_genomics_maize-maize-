@@ -1,4 +1,4 @@
-# Predictive Genomics Pipeline
+﻿# Predictive Genomics Pipeline
 
 Steps:
 1. python -m venv .venv
